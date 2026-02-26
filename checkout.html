@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Payment</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="payment-container">
+
+    <h2>Payment Methods</h2>
+
+    <!-- UPI -->
+    <div class="option" onclick="selectMethod('upi')">
+        <div class="pay-left">
+            <img src="image/UPI.jpg" class="pay-logo">
+            <span>UPI</span>
+        </div>
+    </div>
+
+    <!-- Card -->
+    <div class="option" onclick="selectMethod('card')">
+        <div class="pay-left">
+            <img src="image/VISA.png" class="pay-logo">
+            <img src="image/Mastercard.jpg" class="pay-logo">
+            <img src="image/Rupay.png" class="pay-logo">
+            <span>Credit / Debit Card</span>
+        </div>
+    </div>
+
+    <!-- Netbanking -->
+    <div class="option" onclick="selectMethod('netbanking')">
+        <div class="pay-left">
+            <i class="fa-solid fa-building-columns pay-icon"></i>
+            <span>Netbanking</span>
+        </div>
+    </div>
+
+    <div id="payment-form"></div>
+
+    <button class="pay-btn" onclick="startPayment()">Pay Securely</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

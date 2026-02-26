@@ -1,0 +1,170 @@
+body{
+margin:0;
+font-family:Arial;
+background:#f1f3f6;
+}
+
+/* Navbar */
+.navbar{
+background:#0acbd5;
+color:white;
+padding:15px 30px;
+display:flex;
+justify-content:space-between;
+}
+
+/* Banner */
+.banner{
+background:linear-gradient(90deg,#ff512f,#dd2476);
+color:white;
+text-align:center;
+padding:20px;
+font-weight:bold;
+}
+
+/* Product Grid */
+#product-list{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.03);
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.old{
+text-decoration:line-through;
+color:gray;
+font-size:14px;
+}
+
+.rating{
+color:#ff9800;
+font-size:14px;
+}
+
+.quantity{
+display:flex;
+justify-content:center;
+gap:5px;
+margin:8px 0;
+}
+
+button{
+background:#00bbff;
+border:none;
+padding:8px 12px;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.center{
+text-align:center;
+margin-top:30px;
+}
+
+/* Payment UI */
+/* .payment-container{
+background:white;
+width:380px;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+margin:50px auto;
+} */
+ .payment-container img{
+    max-width:40px !important;
+    height:24px !important;
+    width:auto !important;
+    object-fit:contain;
+}
+
+.option{
+padding:12px;
+border:1px solid #ddd;
+border-radius:8px;
+margin-bottom:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.option:hover{
+border-color:#2874f0;
+background:#f0f5ff;
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin-top:8px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.pay-btn{
+width:100%;
+margin-top:20px;
+padding:12px;
+background:#2874f0;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+.card img{
+height:220px;
+object-fit:contain;
+background:white;
+}
+.pay-left{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.pay-logo{
+height:24px;
+width:auto;
+max-width:40px;
+object-fit:contain;
+}
+
+.pay-icon{
+font-size:20px;
+color:#2874f0;
+}
+
+.option{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:12px;
+border:1px solid #ddd;
+border-radius:10px;
+margin-bottom:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.option:hover{
+border-color:#2874f0;
+background:#f5f9ff;
+}
